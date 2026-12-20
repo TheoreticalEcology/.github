@@ -12,7 +12,7 @@ This organisation hosts software, teaching material and analysis code from our g
 - [EcoPhyloSim](https://github.com/TheoreticalEcology/EcoPhyloSim): R package for simulation of biogeographical and phylogenetic data
 - [ProfoundData](https://github.com/TheoreticalEcology/ProfoundData): checking and benchmarking of dynamic vegetation models
 
-Further packages by group members, such as DHARMa and BayesianTools, are listed at [florianhartig.github.io/software](https://florianhartig.github.io/software/).
+More software of the group is listed on the [software page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/software).
 
 ## Teaching material
 
@@ -28,4 +28,4 @@ Analysis code and data accompanying individual papers are in separate repositori
 
 ## Questions
 
-Please use the issue tracker of the relevant repository. Contact details of the group are on the [university team page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig).
+Please use the issue tracker of the relevant repository. Contact details of the group are on the [university team page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/team).
