@@ -2,27 +2,30 @@
 
 We use theory, computer simulations and statistics / data science to quantify patterns and unravel mechanisms in ecology, evolution and conservation. We are particularly interested in the mechanisms that govern species interactions, community assembly and biodiversity patterns at all scales.
 
-This organisation hosts code, data and teaching material from our group. Much of our software is open source and documented for reuse.
+This organisation hosts software, teaching material and analysis code from our group.
 
-## Where to find us
+**Links:** [Group website](https://theoreticalecology.github.io/) · [University page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig) · [Google Scholar](https://scholar.google.com/citations?user=M1C2eUkAAAAJ) · [YouTube](https://www.youtube.com/channel/UCHbAgGxkGjIN_WYcOkB5EvQ) · [Open positions and news](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/news)
 
-- Group website: https://theoreticalecology.github.io/
-- University page: https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig
-- Publications: https://scholar.google.com/citations?user=M1C2eUkAAAAJ
-- Videos: https://www.youtube.com/channel/UCIEuZpCKdN96I9yacroJaBw
+## Software
 
-## Selected repositories
+- [s-jSDM](https://github.com/TheoreticalEcology/s-jSDM): scalable joint species distribution modeling (R package [sjSDM](https://cran.r-project.org/web/packages/sjSDM/index.html) on CRAN)
+- [EcoPhyloSim](https://github.com/TheoreticalEcology/EcoPhyloSim): R package for simulation of biogeographical and phylogenetic data
+- [ProfoundData](https://github.com/TheoreticalEcology/ProfoundData): checking and benchmarking of dynamic vegetation models
 
-- [s-jSDM](https://github.com/TheoreticalEcology/s-jSDM): scalable joint species distribution models
-- [ProfoundData](https://github.com/TheoreticalEcology/ProfoundData): access to the PROFOUND database for forest model evaluation
-- [BScStatistikUndBioinformatik](https://github.com/TheoreticalEcology/BScStatistikUndBioinformatik): course material, BSc Statistics and Bioinformatics
+Further packages by group members, such as DHARMa and BayesianTools, are listed at [florianhartig.github.io/software](https://florianhartig.github.io/software/).
 
-Other R packages from the group (e.g. DHARMa, BayesianTools, cito) are listed with documentation at https://florianhartig.github.io/software/.
+## Teaching material
 
-## Citing and contact
+- [BScStatistikUndBioinformatik](https://github.com/TheoreticalEcology/BScStatistikUndBioinformatik): BSc course Statistik und Bioinformatik
+- [AdvancedRegressionModels](https://github.com/TheoreticalEcology/AdvancedRegressionModels): advanced course on regression models
+- [machinelearning](https://github.com/TheoreticalEcology/machinelearning): machine learning with Keras and TensorFlow in R
+- [DataScienceInR](https://github.com/TheoreticalEcology/DataScienceInR): first course in statistics and data science in R
+- [ecodata](https://github.com/TheoreticalEcology/ecodata): ecological datasets for teaching
 
-Please cite the package or paper named in each repository. For questions, open an issue in the relevant repository. For other enquiries see the team page of the university site above.
+## Code for publications
 
-## Open positions
+Analysis code and data accompanying individual papers are in separate repositories, for example [Pichler et al. 2019](https://github.com/TheoreticalEcology/Pichler-et-al-2019) (trait matching with machine learning) and [Mair et al. 2020](https://github.com/TheoreticalEcology/Mair-et-al-2020) (MDD concept for non-significant results).
 
-Announced on the group's news page: https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/news
+## Questions
+
+Please use the issue tracker of the relevant repository. Contact details of the group are on the [university team page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig).
